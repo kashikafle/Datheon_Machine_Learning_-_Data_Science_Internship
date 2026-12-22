@@ -3,11 +3,13 @@
 **Intern:** Kashi Raj Kafle
 **Application ID:** DT-2026-9EQO5 (Batch 01)
 **Programme:** Machine Learning & Data Science Internship — Datheon
+**Status:** Completed & Verified — certified (November–December 2026)
 **GitHub:** [kashikafle](https://github.com/kashikafle)
 **Repository:** https://github.com/kashikafle/Datheon_Machine_Learning_-_Data_Science_Internship
-**Deadline:** Wednesday 16 December 2026
 
 This repository contains the internship deliverables: three Jupyter notebooks, each a complete, executed end-to-end analysis with markdown explanations, code, outputs and charts embedded. The internship requires 2 of 4 tasks; three are completed here.
+
+**Skills demonstrated:** Python · pandas · NumPy · scikit-learn · XGBoost · imbalanced-learn (SMOTE) · Seaborn/Matplotlib · leak-free preprocessing pipelines · cross-validation and hyperparameter tuning · model evaluation (accuracy, F1, ROC-AUC, RMSE, MAE, R²)
 
 ## Tasks
 
